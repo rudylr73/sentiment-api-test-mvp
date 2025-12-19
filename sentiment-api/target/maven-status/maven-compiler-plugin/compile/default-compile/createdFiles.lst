@@ -1,0 +1,12 @@
+com\sentiment_api\sentiment_api\SentimentApplication.class
+service\JsonService$ResponseFromDS.class
+service\JsonService.class
+service\ValidationService.class
+model\SentimentRequest.class
+util\TextCleaner.class
+service\JsonService$RequestToDS.class
+service\DataScienceSimulator$ResponseJson.class
+service\SentimentProcessor.class
+service\DataScienceSimulator.class
+controller\SentimentController.class
+model\SentimentResponse.class
